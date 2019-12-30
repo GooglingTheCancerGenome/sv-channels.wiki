@@ -1,0 +1,1 @@
+An [overview](https://software.broadinstitute.org/gatk/documentation/article?id=23390#comparison) of discrepancies among version by the GATK team. Here is a [page](https://documentation.dnanexus.com/science/scientific-guides/human-genome) from DNAnexus.
