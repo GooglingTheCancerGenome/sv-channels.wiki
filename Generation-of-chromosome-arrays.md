@@ -7,3 +7,5 @@ The script [chr_array](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/s
 * a [chromosome_name]_snv.npy.gz file for each chromosome, generated with [snv](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/snv.py)
 
 The script generates one [bcolz carray](https://bcolz.readthedocs.io/en/latest/tutorial.html) for each chromosome.
+
+AK: What's the structure?
