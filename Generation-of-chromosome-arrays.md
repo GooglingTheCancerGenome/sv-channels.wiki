@@ -8,4 +8,4 @@ The script [chr_array](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/s
 
 The script generates one [bcolz carray](https://bcolz.readthedocs.io/en/latest/tutorial.html) for each chromosome.
 
-*AK: What's the structure?*
+*AK: What's the structure of JSON?*
