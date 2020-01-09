@@ -1,4 +1,4 @@
-The script [chr_array](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/chr_array.py) expects in input:
+The script [chr_array](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/chr_array.py) expects the following input:
 * a bigWig file generated with the [GEM library](https://sourceforge.net/projects/gemlibrary/files/gem-library/) with the [SGE script](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/mappability/SGE_scripts/run_gem.sh) containing the mappability track for 151 bp reads (see files GRCh37.151mer.bw and GRCh38.151mer.bw respectively for the two versions of the reference genome). The GEM library is currently not on conda. The conda module [Gem](https://anaconda.org/hcc/gem) is another program.
 * a split_reads.json.gz file generated with [split_reads](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/split_reads.py)
 * a clipped_reads.json.gz file generated with [clipped_reads](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/clipped_reads.py)
