@@ -1,5 +1,5 @@
-# Label generation
-Currently, the following two scripts can be used to generate labels:
+# SV labelling
+Currently, the following two scripts can be used to generate labelled JSON files:
 * split reads approach: [label_window_pairs_on_split_read_positions.py](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/label_window_pairs_on_split_read_positions.py)
 * SV filtering approach: [label_window_pairs_with_svcallset.py](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/label_window_pairs_with_svcallset.py)
 
