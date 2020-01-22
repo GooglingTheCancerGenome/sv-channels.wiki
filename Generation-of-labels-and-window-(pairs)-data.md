@@ -1,9 +1,9 @@
 # Label generation
 Currently, the following two scripts can be used to generate labels:
-* split reads approach: [label_window_pairs.py](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/label_window_pairs.py)
+* split reads approach: [label_window_pairs_on_split_read_positions.py](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/label_window_pairs_on_split_read_positions.py)
 * SV filtering approach: [label_window_pairs_with_svcallset.py](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/genome_wide/label_window_pairs_with_svcallset.py)
 
-**label_window_pairs.py**
+**label_window_pairs_on_split_read_positions.py**
 Input arguments:
 * ibam: input BAM file. Only used to get the dictionary {keys:chromosome names, values:chromosome lengths} with the function [get_chr_len_dict](https://github.com/GooglingTheCancerGenome/CNN/blob/d88ea3ec24a63a132587b561f2d34b8c2571f152/scripts/genome_wide/functions.py#L297). The same dictionary could be obtained from the FAI index.
 * sample: sample ID, used to reconstruct the path to the folder containing the channel data. Used to find the directory with the channel data ("outputpath/sample")
