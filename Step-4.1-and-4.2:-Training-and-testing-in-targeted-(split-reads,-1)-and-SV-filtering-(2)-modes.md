@@ -29,4 +29,4 @@ For cross-validation:
    `--training_sample NA12878 `
    `--outputpath "/hpc/cog_bioinf/ridder/users/lsantuari/Processed/DeepSV/channel_data/" `
    `--logfile model_training.log `
-   `--mode test`
+#   `--mode test`
