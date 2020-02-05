@@ -19,3 +19,14 @@ A folder named train_'training_sample'\_test_'training_sample' with:
 * a 'predictions' folder with:
     * a BEDPE file named 'results_DEL_predicted_2.bedpe' with the predicted SVs (predicted label == true label), including the SV score (different of the posterior probabilities Pr(DEL|X) - Pr(noDEL|X)
     *  a BEDPE file named 'results_wrong_predictions_2.bedpe' with the wrongly predicted SVs (predicted label != true label)
+
+Example:
+
+For cross-validation:
+
+`python train_model_with_fit.py `
+   `--test_sample NA12878 `
+   `--training_sample NA12878 `
+   `--outputpath "/hpc/cog_bioinf/ridder/users/lsantuari/Processed/DeepSV/channel_data/" `
+   `--logfile model_training.log `
+   `--mode test`
