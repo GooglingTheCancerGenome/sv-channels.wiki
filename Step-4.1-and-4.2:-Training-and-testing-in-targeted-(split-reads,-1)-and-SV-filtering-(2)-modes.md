@@ -11,7 +11,7 @@ Inputs:
 
 Output:
 
-A folder named train_'training_sample'\_test_'training_sample' with:
+A folder named train_'training_sample'\_test_'test_sample' with:
 
 * a 'confusion_matrix' folder with the confusion matrix in CSV format (columns are predicted, rows are true)
 * a 'plots' folder with the precision-recall plot
