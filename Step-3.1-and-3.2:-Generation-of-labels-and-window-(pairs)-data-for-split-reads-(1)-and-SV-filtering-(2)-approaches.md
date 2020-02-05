@@ -23,9 +23,10 @@ Most of the input arguments are the same as for `label_window_pairs.py` apart fr
 
 # Generation of window data
 The script [create_window_pairs.py](https://github.com/GooglingTheCancerGenome/CNN/blob/dev/scripts/model/data/create_window_pairs.py) takes care of generating the training data from the labelled (pair of) positions.
+
 Input arguments are:
 * bam: BAM file, not used currently, it can be safely deleted.
-* outputpath: folder where to place the output files
+* outputpath: folder where to place the output files (parent folder of the _chr_array_)
 * sample: sample name
 * logfile: name of the logfile
 * window: window size. It must be the same as the window size used in generating the labels.
