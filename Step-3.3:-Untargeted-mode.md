@@ -11,4 +11,5 @@ The first argument of this script is either:
 * 'negative': generate the negative set, with label noSV
 The other arguments are:
 * chrlist: list of chromosome to generate the positive/negative set for;
-* 
+
+...to be finished
