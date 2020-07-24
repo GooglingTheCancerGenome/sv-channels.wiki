@@ -32,3 +32,10 @@ High coverage samples:
 | NA19648 |   |   |  |
 | NA20502 |   |   |  |
 | NA20845 |   |   |  |
+
+Processing the 1KG dataset with sv-callers:
+```
+cd /project/gcg/Data/1KG
+git clone https://github.com/GooglingTheCancerGenome/sv-callers.git
+cd sv-callers
+```
